@@ -1,0 +1,20 @@
+Subject: Data Analyst / Software Engineer - {{Company}}
+
+Hi {{Name}},
+
+I hope you are doing well.
+
+My name is Kommi Tirupathi Naidu, a Computer Science Engineering student with hands-on
+experience in Data Analytics.
+
+I've worked on end-to-end analytics projects using SQL, Python (Pandas), MySQL, and Power BI. I've built dashboards on OLA ride data, analyzing revenue and cancellations to identify a potential 15% improvement opportunity. I also delivered a cricket performance analytics project involving web scraping, data cleaning, and insight-driven dashboards, and I am actively seeking
+Software Engineer / Data Analytics / Data Science opportunities at {{Company}}.
+
+I have attached my resume for a quick review and would be glad to discuss
+any relevant openings if my profile fits your requirements.
+
+Thank you for your time.
+
+Best regards,
+Tirupathi Naidu
+Phone: 9059958184
